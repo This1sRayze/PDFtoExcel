@@ -1,0 +1,14 @@
+# Requirements for PDF to Excel Converter
+
+# Core data processing
+pandas>=1.5.0
+openpyxl>=3.0.10
+
+# PDF processing libraries
+tabula-py>=2.5.1
+pdfplumber>=0.7.6
+PyPDF2>=3.0.1
+
+# Optional: for enhanced functionality
+# xlsxwriter>=3.0.3  # Alternative Excel writer
+# python-dateutil>=2.8.2  # Better date parsing
